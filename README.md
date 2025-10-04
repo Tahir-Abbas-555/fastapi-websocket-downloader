@@ -59,7 +59,7 @@ uv pip install -r pyproject.toml
 ```
 or if using pip:
 ```bash
-pip install fastapi uvicorn
+pip install fastapi uvicorn[standard] requests
 ```
 
 ---
